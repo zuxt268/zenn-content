@@ -3,7 +3,7 @@ title: "半分の時間I/O待ちのプログラムが4つあるとき、CPUは�
 emoji: "😽"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["os", "cpu", "process"]
-published: false
+published: true
 ---
 
 ## 考え方

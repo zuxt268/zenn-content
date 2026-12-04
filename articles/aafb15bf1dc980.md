@@ -3,7 +3,7 @@ title: "マルチスレッドよりシングルスレッドが有利な環境は
 emoji: "🙆"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["os", "thread", "concurrency", "performance", "redis"]
-published: false
+published: true
 ---
 
 ## シングルスレッドが優れている場面
